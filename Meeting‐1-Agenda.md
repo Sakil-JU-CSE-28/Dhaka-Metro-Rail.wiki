@@ -1,6 +1,6 @@
 
 
-## _Date/Platform_ : _December-1 2023_ Google Meet  
+## _Date/Platform_ : _December-2 2023_ Google Meet  
 Meeting link : https://meet.google.com/xjs-eioj-aqy
 
 
