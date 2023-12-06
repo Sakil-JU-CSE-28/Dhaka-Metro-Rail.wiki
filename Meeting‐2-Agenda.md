@@ -6,6 +6,7 @@
 
 ### Decisions Needed
   * Decisions about the documentation tool we will use in our project.
+  * Decisions about the coding standard we will use in our project.
   * Decisions about the topics to be covered in our SRS.
   * Decisions about who will do which part of our SRS.
 
