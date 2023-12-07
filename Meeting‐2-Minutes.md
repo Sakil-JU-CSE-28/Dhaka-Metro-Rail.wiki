@@ -19,10 +19,10 @@
 
 | Action        | Allocated Team Members | Deadline    |
 | ------------- | -------------          | ----------- |
-| Action-1      |    Ashraful      | 07-12-2023  |        
+| Action-1      |    Sagor     | 07-12-2023  |        
 | Action-2      |    Ashraful Sagor        |  08-12-2023|           |
 | Action-3      | Liton Wasif        |  08-12-2023| 
 | Action-4      | Sakil Liton        |  08-12-2023| 
-| Action-5      | Sakil Sagor        |  08-12-2023| 
+| Action-5      | Ashraful Sagor       |  08-12-2023| 
 | Action-6      | Sakil Wasif       |  08-12-2023| 
 | Action-7      | Ashraful Sakil        |  08-12-2023| 
