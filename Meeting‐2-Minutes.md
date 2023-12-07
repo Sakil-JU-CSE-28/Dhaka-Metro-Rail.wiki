@@ -13,7 +13,7 @@
 2. SRS Introduction
 3. SRS Overall description
 4. SRS External Interface Requirement
-5. SRS Systen Features
+5. SRS System Features
 6. SRS non-functional requirements
 7. Apendix
 
