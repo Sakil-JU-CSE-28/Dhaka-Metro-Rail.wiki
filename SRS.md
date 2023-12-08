@@ -1,10 +1,10 @@
 # Software Requirements Specification for DhakaMetro App
 ## Prepared by
-** Liton Chandro(365) **
-** Ahnaf Wasif(366) **
-**  Md. Sagor Islam(372) **
-** Ashraful(385) **
-** Md. Sakil Ahmed(390) **
+**Liton Chandro(365)** <br>
+**Ahnaf Wasif(366)** <br>
+**Md. Sagor Islam(372)** <br>
+**Ashraful(385)** <br>
+**Md. Sakil Ahmed(390)**
 
 # Chapter - 01
 ## Introduction
