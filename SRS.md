@@ -134,6 +134,35 @@ Uses secure HTTPS for communication. Sends emergency alerts via SMS or Phone Cal
 # Chapter 04
 ## System Features
 
+### 4.1 Route Optimization
+### 4.1.1 Description and Priority
+Optimizes travel routes for time and cost. High priority
+### 4.1.2 Stimulus/Response Sequences
+* User selects source and destination.
+*  App calculates the optimized route based on real-time metro data.
+*  User views alternative routes with estimated time and cost.
+*  User confirms the selected route.
+### 4.1.3 Functional Requirements
+REQ-1: The app must access real-time metro data, including train schedules,
+delays, and station capacities. <br>
+
+REQ-2: The optimization algorithm must consider both time and cost factors,
+prioritizing the quickest and most cost-effective routes.
+
+### 4.2 Station and Metro Reviews
+### 4.2.1 Description and Priority
+Allows users to review stations and metro services. Medium priority
+### 4.2.2 Stimulus/Response Sequences
+* User selects a station or metro for review.
+* App displays existing reviews and ratings.
+* User submits a new review with an optional rating.
+* Admin moderates the review before publication.
+### 4.2.3 Functional Requirements
+REQ-1: Users can submit reviews with optional ratings.
+REQ-2: Reviews should include text comments.
+REQ-3: Admins can moderate and remove inappropriate content.
+REQ-4: The app should display the average rating for each station and metro
+
 # Chapter 05
 ## Other non-functional Requirements
 ### 5.1 Performance Requirements
