@@ -158,10 +158,10 @@ Allows users to review stations and metro services. Medium priority
 * User submits a new review with an optional rating.
 * Admin moderates the review before publication.
 ### 4.2.3 Functional Requirements
-REQ-1: Users can submit reviews with optional ratings.
-REQ-2: Reviews should include text comments.
-REQ-3: Admins can moderate and remove inappropriate content.
-REQ-4: The app should display the average rating for each station and metro
+REQ-1: Users can submit reviews with optional ratings.<br>
+REQ-2: Reviews should include text comments.<br>
+REQ-3: Admins can moderate and remove inappropriate content.<br>
+REQ-4: The app should display the average rating for each station and metro.<br>
 
 # Chapter 05
 ## Other non-functional Requirements
