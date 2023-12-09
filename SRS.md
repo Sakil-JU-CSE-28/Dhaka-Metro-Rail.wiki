@@ -25,7 +25,8 @@ The Dhaka Metro Rail App is designed to cater to a diverse audience with varying
 ### 1.4 Product Scop
 The product scope for the Dhaka Metro Rail encompasses a comprehensive suite of features and functionalities aimed at providing a seamless and efficient commuting experience for the residents and visitors of Dhaka. The primary focus is on developing a user-friendly mobile application that offers real-time information about the metro system, including live train schedules, route planning, and station details. The app will integrate a secure and convenient ticketing system, allowing users to make cashless transactions for metro rides. Not only does it cater to the needs of regular commuters, but it also addresses the requirements of occasional riders, tourists, and individuals with accessibility needs. The product scope extends to system administrators responsible for managing and maintaining the metro system, ensuring that the app seamlessly integrates with the overall transportation infrastructure. In addition, the app aims to enhance communication by providing timely notifications and alerts to users, keeping them informed about service updates, delays, and other relevant information. Overall, the product scope for the Dhaka Metro Rail is designed to create a holistic solution that improves accessibility, efficiency, and the overall quality of the metro commuting experience in Dhaka.
 ### 1.5 References
-
+This document is inspired by class materials that are provided for this project <br>
+[Requirements Specification layout](https://www.overleaf.com/latex/templates/cse327-requirements-specification-layout/cdkgpvhbcnmv)
 # Chapter 02 
 ## Overall Description
 ### 2.1 Product Perspective
