@@ -26,78 +26,138 @@ The Dhaka Metro Rail App is designed to cater to a diverse audience with varying
 The product scope for the Dhaka Metro Rail encompasses a comprehensive suite of features and functionalities aimed at providing a seamless and efficient commuting experience for the residents and visitors of Dhaka. The primary focus is on developing a user-friendly mobile application that offers real-time information about the metro system, including live train schedules, route planning, and station details. The app will integrate a secure and convenient ticketing system, allowing users to make cashless transactions for metro rides. Not only does it cater to the needs of regular commuters, but it also addresses the requirements of occasional riders, tourists, and individuals with accessibility needs. The product scope extends to system administrators responsible for managing and maintaining the metro system, ensuring that the app seamlessly integrates with the overall transportation infrastructure. In addition, the app aims to enhance communication by providing timely notifications and alerts to users, keeping them informed about service updates, delays, and other relevant information. Overall, the product scope for the Dhaka Metro Rail is designed to create a holistic solution that improves accessibility, efficiency, and the overall quality of the metro commuting experience in Dhaka.
 ### 1.5 References
 This document is inspired by class materials that are provided for this project <br>
-[Requirements Specification layout](https://www.overleaf.com/latex/templates/cse327-requirements-specification-layout/cdkgpvhbcnmv)
+* [Requirements Specification layout](https://www.overleaf.com/latex/templates/cse327-requirements-specification-layout/cdkgpvhbcnmv)
+
 # Chapter 02 
 ## Overall Description
+
 ### 2.1 Product Perspective
+DhakaMetro App is a standalone product designed exclusively for the Dhaka metro system.
+
 ### 2.2 Product Functions
+* Route for min dis/time from source station to destination station.
+* Route for minimum cost from source station to destination station
+* View Station ( user can review the station)
+* View Metro ( user can review the metro)
+* Buy Ticket
+* Login
+* Register
+* Emergency stop
+* In Danger( for females and disabilities)
+* Search friend
+
 ### 2.3 User Classes and Characteristics
+### 2.3.1 Regular Commuter Class
+### Characteristics : 
+* Frequency of Use: Daily or regularly.
+*  Technical Expertise: Moderate.
+*  Security Level: Standard.
+### Implementation Considerations : 
+* Implement features like route optimization, ticket purchase, and station/metro reviews accessible for daily use.
+* Provide user-friendly interfaces for easy navigation.
+
+### 2.3.2 Occasional Traveler Class
+### Characteristics : 
+* Frequency of Use: Occasionally.
+* Technical Expertise: Basic.
+* Security Level: Standard.
+### Implementation Considerations : 
+* Simplify the user interface for easy understanding.
+* Provide onboarding guides for occasional users.
+
+### 2.3.3 Admin Personnel Class
+### Characteristics : 
+* Frequency of Use: Moderate.
+* Technical Expertise: Advanced.
+* Security Level: High.
+### Implementation Considerations : 
+* Implement moderation features for reviews.
+* Enhance security measures for admin access.
+
+### 2.3.4 Authenticated User Class
+### Characteristics : 
+* Frequency of Use: Depends on the user type (regular, occasional, or
+admin).
+* Technical Expertise: Varies based on user type.
+* Security Level: Standard to High.
+### Implementation Considerations : 
+* Implement a secure authentication mechanism.
+* Store and transmit user data securely.
+
+### 2.3.5  Emergency User Class
+### Characteristics : 
+* Frequency of Use: In emergency situations
+* Technical Expertise: Basic to Advanced.
+* Security Level: High.
+### Implementation Considerations : 
+* Implement a quick and accessible emergency stop option.
+* Include an ”In Danger” button for immediate assistance.
+
+### 2.3.6  Social User Class
+### Characteristics : 
+* Frequency of Use: Socially active.
+* Technical Expertise: Moderate.
+* Security Level:  Standard.
+### Implementation Considerations : 
+* Implement features like friend search and communication between friends.
+* Allow users to set privacy preferences for friend searches.
+
 ### 2.4 Operating Environment
-### 2.5 User Documentation
-### 2.6 Assumptions and Dependencies
+DhakaMetro App operates on Android, requiring GPS and internet connectivity.
+
+### 2.5 Design and Implementation Constraints
+The app must comply with metro safety regulations. 
+It will use a secure payment gateway for ticket purchases.
+
+### 2.6 User Documentation
+User documentation will include in-app guides and online FAQs.
+### 2.7 Assumptions and Dependencies
+
+Assumes availability of real-time metro data and all stations are operational. 
+Dependency on a secure third-party payment gateway.
 
 # Chapter 03
+
 ## External Interface Requirements
+
 ### 3.1 User Interfaces
+* Intuitive selection screens
+*  Review submission forms
+*  Secure login and registration screens
 ### 3.2 Hardware Interfaces
+Compatible with GPS-enabled smartphones.
 ### 3.3 Software Interfaces
+Integrates with metro database for real-time updates
 ### 3.4 Communications Interfaces
+Uses secure HTTPS for communication. Sends emergency alerts via SMS or Phone Call.
+
 # Chapter 04
 ## System Features
-### 1. Route for Min Distance or Time
-This feature allows users to find the fastest or shortest route from their current location to their destination station.
-The app will calculate the distance and time for each possible route, taking into account real-time traffic and train schedules.
-Users can specify their preferred mode of travel (e.g., fastest, shortest, least number of transfers).
-
-### 2. Route for Min cost 
-This feature helps users find the cheapest way to travel between two stations.
-The app will consider different ticket options and fare combinations to find the most cost-effective route.
-Users can see the breakdown of costs for each leg of the journey.
-### 3. View Metro
-This feature allows users to see real-time information about specific trains on the Dhaka Metro Rail system.
-Users can track the location of trains, view their current status (e.g., delayed, cancelled), and see the next few stations on the route.
-This feature can help users plan their journeys and avoid delays.
-### 4. View Station
-This feature provides users with detailed information about each station on the Dhaka Metro Rail system. 
-Users can view station facilities (e.g., restrooms, elevators, escalators, parking), accessibility features, nearby landmarks, and reviews from other users.
-The app can also display real-time information on platform assignments, train arrival times, and service disruptions.
-### 5. Buy Ticket
-This feature allows users to purchase tickets for their journeys directly from the app.
-Users can choose from various ticket options (e.g., single journey, daily pass, monthly pass) and pay using different payment methods (e.g., credit card, debit card, mobile wallet).
-The app can also store purchased tickets electronically for easy access on the day of travel.
-### 6. Login
-This feature allows users to create an account and access additional features and functionalities within the app.
-Registered users can save their favorite routes, purchase tickets more easily, access their travel history, and receive personalized notifications.
-Login also enables users to submit reviews and feedback about stations, metros, and other aspects of the service.
-### 7. Register
-This feature allows new users to create an account and start using the Dhaka Metro Rail app.
-Users can register using their email address or social media accounts.
-The registration process collects basic information about the user, which can be used to personalize their experience and provide relevant updates and recommendations.
-### 8. Emergency Stop
-This safety feature allows passengers to report emergencies directly from the app.
-Users can activate the emergency stop by tapping a button on the app interface.
-This will send an alert to the metro control center with the user's location and details of the emergency.
-### 9. In Danger
-This feature provides additional safety and security for female passengers and passengers with disabilities.
-Users can activate the "In Danger" feature if they feel threatened or unsafe on the train or station.
-This will send an emergency alert to the metro control center with the user's location and a description of the situation.
-Security personnel will be dispatched to assist the user immediately.
-### 10. Search Friend 
-This feature helps users locate their friends or family members who are also using the Dhaka Metro Rail app.
-Users can search for friends by their name or phone number.
-This feature can help users meet up with friends at their destination station or arrange to travel together.
-These system features are designed to enhance the user experience and make navigating the Dhaka Metro Rail system more efficient, convenient, and safe.
 
 # Chapter 05
 ## Other non-functional Requirements
 ### 5.1 Performance Requirements
+The app must load route information within 5 seconds.
 ### 5.2 Safety Requirements
+The emergency stop feature must respond within 2 seconds.
 ### 5.3 Security Requirements
+User data must be encrypted during transmission.
 ### 5.4 Software Quality Attributes
+Usability is prioritized over complexity.
 ### 5.5 Business Rule
+Admins can moderate and remove inappropriate content.
 # Chapter 06
 ## Other Requirements
+* Database should be backed up daily.
+* Internationalization support for future expansion.
 # Appendices
 ## Glossary
+* Metro: Subway or underground railway system
+* GPS: Global Positioning System
 ## Analysis Model
+ * Use Case Diagram
+*  Sequence Diagram
+*  Flow Diagram
+*  Class Diagram
 ## To be Determined
+TBD items are tracked and updated throughout the development process.
