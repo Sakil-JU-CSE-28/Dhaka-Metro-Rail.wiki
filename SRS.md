@@ -163,6 +163,60 @@ REQ-2: Reviews should include text comments.<br>
 REQ-3: Admins can moderate and remove inappropriate content.<br>
 REQ-4: The app should display the average rating for each station and metro.<br>
 
+### 4.3 Ticket Purchase
+### 4.3.1 Description and Priority
+Facilitates the purchase of metro tickets within the app. High priority
+### 4.3.2 Stimulus/Response Sequences
+*  User selects the desired journey.
+* App calculates ticket cost.
+* User provides payment details.
+* App processes the payment.
+* User receives a digital ticket in the app.
+### 4.3.3 Functional Requirements
+
+REQ-1: The app must integrate with a secure payment gateway.<br>
+REQ-2: Users should receive digital tickets with QR codes.<br>
+REQ-3: The app should provide a receipt for each transaction.<br>
+
+### 4.4 User Authentication (Login/Register)
+### 4.4.1 Description and Priority
+Securely authenticates users for personalized experiences. Medium priority.
+### 4.4.2 Stimulus/Response Sequences
+*  User selects login or registration.
+* User provides credentials or registers with personal information.
+* App verifies credentials or registers new users.
+* Authenticated users gain access to personalized features.
+### 4.4.3 Functional Requirements
+
+REQ-1: User data must be securely stored and transmitted.<br>
+REQ-2: Users can recover passwords through email verification.<br>
+REQ-3: Authenticated users gain access to personalized features.<br>
+
+### 4.5 Emergency Stop and In-Danger Alerts
+### 4.5.1 Description and Priority
+Provides a quick and accessible emergency stop option. High priority.
+### 4.5.2 Stimulus/Response Sequences
+*   User activates emergency stop.
+* App immediately notifies metro authorities.
+* Authorities confirm and initiate an emergency stop.
+### 4.5.3 Functional Requirements
+
+REQ-1: The emergency stop feature must respond within 2 seconds. <br>
+REQ-2: The app should include an ”In Danger” button for immediate assistance.<br>
+
+### 4.6 Friend Search
+### 4.5.1 Description and Priority
+Facilitates social connections among metro users. Low priority.
+### 4.5.2 Stimulus/Response Sequences
+*  User initiates a friend search.
+* App displays nearby users open to connection.
+* Users can send or accept friend requests.
+### 4.5.3 Functional Requirements
+
+REQ-1: Users can set privacy preferences for friend searches.<br>
+REQ-2: The app should facilitate communication between friends.<br>
+
+
 # Chapter 05
 ## Other non-functional Requirements
 ### 5.1 Performance Requirements
