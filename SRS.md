@@ -42,7 +42,7 @@ DhakaMetro App is a standalone product designed exclusively for the Dhaka metro 
 * Buy Ticket
 * Login
 * Register
-* Emergency stop
+* View Profile
 * In Danger( for females and disabilities)
 * Search friend
 
@@ -194,15 +194,15 @@ REQ-3: Authenticated users gain access to personalized features.<br>
 
 ### 4.5 Emergency Stop and In-Danger Alerts
 ### 4.5.1 Description and Priority
-Provides a quick and accessible emergency stop option. High priority.
+Provides a quick and accessible In Danger option. High priority.
 ### 4.5.2 Stimulus/Response Sequences
-*   User activates emergency stop.
-* App immediately notifies metro authorities.
-* Authorities confirm and initiate an emergency stop.
+*   User activates In Danger.
+* App immediately notifies  authorities.
+* Authorities confirm and take step.
 ### 4.5.3 Functional Requirements
 
-REQ-1: The emergency stop feature must respond within 2 seconds. <br>
-REQ-2: The app should include an ”In Danger” button for immediate assistance.<br>
+REQ-1: The In Danger feature must respond within 2 seconds. <br>
+
 
 ### 4.6 Friend Search
 ### 4.5.1 Description and Priority
