@@ -192,13 +192,14 @@ REQ-1: User data must be securely stored and transmitted.<br>
 REQ-2: Users can recover passwords through email verification.<br>
 REQ-3: Authenticated users gain access to personalized features.<br>
 
-### 4.5 Emergency Stop and In-Danger Alerts
+### 4.5 In-Danger and Alerts
 ### 4.5.1 Description and Priority
 Provides a quick and accessible In Danger option. High priority.
 ### 4.5.2 Stimulus/Response Sequences
 *   User activates In Danger.
 * App immediately notifies  authorities.
 * Authorities confirm and take step.
+* Give notification about upcoming danger
 ### 4.5.3 Functional Requirements
 
 REQ-1: The In Danger feature must respond within 2 seconds. <br>
