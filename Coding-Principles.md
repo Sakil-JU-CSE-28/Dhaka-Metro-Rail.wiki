@@ -5,7 +5,7 @@ Java is a popular and adaptable programming language that is well-known for its 
 Variable names in Java adhere to the camelCase convention.A variable may have a more descriptive name (age, carname, total_volume) or a short, lowercase name (x, y).The camelCase format is the name convention used for variables in Java.
 
 Rules for Java variables:
-* Use a lowercase letter to begin.
+* Use a lowercase letter to begin or create variable.
 * Every successive word's first letter should be capitalized.
 * Use underscores to divide words only when it is absolutely required.
 * Steer clear of names that begin with dollar signs or underscores.
