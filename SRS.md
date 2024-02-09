@@ -144,7 +144,7 @@ Optimizes travel routes for time and cost. High priority
 *  User confirms the selected route.
 ### 4.1.3 Functional Requirements
 REQ-1: The app must access real-time metro data, including train schedules,
-delays, and station capacities. <br>
+delays, and station capacities etc. <br>
 
 REQ-2: The optimization algorithm must consider both time and cost factors,
 prioritizing the quickest and most cost-effective routes.
