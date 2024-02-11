@@ -2,3 +2,5 @@
 ![searchFrnd](https://github.com/Sakil-JU-CSE-28/Dhaka-Metro-Rail/assets/118765916/47030374-22ad-41ef-ba1f-95dbb1cf910d)
 ![mincost](https://github.com/Sakil-JU-CSE-28/Dhaka-Metro-Rail/assets/139306481/4908414a-50cb-4603-af6f-ebad87c9afc8)
 ![mindist](https://github.com/Sakil-JU-CSE-28/Dhaka-Metro-Rail/assets/139306481/33278aa0-c200-45d6-b601-9393e9a5320f)
+![viewMetro](https://github.com/Sakil-JU-CSE-28/Dhaka-Metro-Rail/assets/50768853/7e38f726-0df0-4227-afb9-1fae5e421f62)
+![viewStation](https://github.com/Sakil-JU-CSE-28/Dhaka-Metro-Rail/assets/50768853/47e5b7ee-a41f-4fd1-8fa9-607034b82bcc)
