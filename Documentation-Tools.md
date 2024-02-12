@@ -12,7 +12,7 @@ Javadoc is the official documentation tool for Java. It comes bundled with the J
 Some Integrated Development Environments (IDE) automatically generate the JavaDoc file like NetBeans, IntelliJ IDEA, Eclipse, etc.
 
 ### Generation of JavaDoc
-To create a JavaDoc you do not need to compile the java file. To create the Java documentation API, you need to write Javadoc followed by file name. `javadoc file_name or javadoc package_name`
+To create a JavaDoc you do not need to compile the java file. To create the Java documentation API, you need to write Javadoc followed by file name. `javadoc file_name or javadoc package_name.`
 
 ### Usage
 Developers can add special comments to their Java code using the Javadoc syntax, and then Javadoc can process these comments to generate comprehensive documentation.
