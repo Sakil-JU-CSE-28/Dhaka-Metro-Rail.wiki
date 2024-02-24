@@ -1,3 +1,5 @@
+_We decided to use github action_
+
 # What is CI
 Continuous Integration (CI) tools are software tools and platforms that facilitate and automate the continuous integration process in software development. These tools help development teams implement CI practices by automating code integration, building, testing, and deployment tasks.
 
