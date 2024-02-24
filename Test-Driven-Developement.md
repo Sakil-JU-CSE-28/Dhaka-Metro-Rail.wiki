@@ -1,5 +1,5 @@
 # Test Driven Developement
-
+### _We conduct TDD by using JUnit Refactoring Workflow_
 TDD in Java is facilitated by various testing frameworks that provides tools for writing, executing and managing testcases.
 
 1. JUnit: [JUnit](https://www.browserstack.com/guide/junit-and-automation-testing) is one of the most popular and open-source testing frameworks used by developers to write and execute [unit test cases](https://www.browserstack.com/guide/unit-testing-java). These tests are designed to test individual components or units of code in isolation which verifies that each module or component of the software works as intended. It provides a structured and standardised way to create, manage and run tests by providing [annotations](https://www.browserstack.com/guide/junit-annotations-with-selenium) and [assertion](https://www.browserstack.com/guide/junit-assertions-for-selenium-testing) methods. @Test, @Before, @After, and @BeforeEach are some of the commonly used annotations. 
@@ -13,6 +13,15 @@ TDD in Java is facilitated by various testing frameworks that provides tools for
 3. Write some code: Write the minimum code necessary to pass the failing test case (GREEN).
 4. Refactor code:  After the test case is passed, refactor the code to improve the design, maintainability and readability (REFACTOR).
 5. Repeat the cycle: Once the code is refactored, return to the “Write a testcase” step to continue the iteration by implementing more tests.
+
+# Workflows of Refactoring
+
+1. Add a Test: Use [specification by example](https://martinfowler.com/bliki/SpecificationByExample.html) by adding a test for yet-to-be-built functionality. This test will fail, making the test suite red.
+
+2. Make it work: Make the failing test pass (go green) by implementing the necessary functionality simply but crudely.
+[Test-Driven Development](https://martinfowler.com/bliki/TestDrivenDevelopment.html) (TDD) is often described in terms of the red-green-refactor cycle
+
+3. Make it Clean: Use refactoring to ensure the overall code base is as clean and well-designed as possible for currently-implemented functionality.
 
 # Standard to follow
 * Write small test cases which fail at the start: Start by writing small test cases that captures the actual behaviour of the functionality. Write a test case such that it fails the expected behaviour confirming that the test is actually testing the functionality.
