@@ -5,7 +5,7 @@
 ## Participants
 * Md Sakil Ahmed( Scrum Master )
 * Product Owner
-* Md. Sagor Islam, Wasif, Liton, Ashraful
+* Md. Sagor Islam, Wasif, Liton, Ashraful ( Developer )
 
 ## Check-In (2 minutes):
 
