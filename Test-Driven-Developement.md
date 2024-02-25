@@ -21,11 +21,18 @@ TDD in Java is facilitated by various testing frameworks that provides tools for
 2. Make it work: Make the failing test pass (go green) by implementing the necessary functionality simply but crudely.
 [Test-Driven Development](https://martinfowler.com/bliki/TestDrivenDevelopment.html) (TDD) is often described in terms of the red-green-refactor cycle
 
-3. Make it Clean: Use refactoring to ensure the overall code base is as clean and well-designed as possible for currently-implemented functionality.
+3. Make it Clean: Refactoring ensures the overall code base is as clean and well-designed as possible for currently implemented functionality.
 
 # Standard to follow
-* Write small test cases which fail at the start: Start by writing small test cases that captures the actual behaviour of the functionality. Write a test case such that it fails the expected behaviour confirming that the test is actually testing the functionality.
-* Tests should be independent: Focus on one functionality at a time and progress in incremental manner. Every test should be self-sufficient and capable of working in isolation. It should not be dependent on any other test case to avoid complexity.
-* Execute tests regularly: A test should be conducted before coding and after coding. It should also be performed after code refactoring. In simple words, run the test for any code change or code update to ensure that any regressions if found should be fixed on time and the development pace should be on track.
+* Write small test cases that fail at the start: Start by writing small test cases that capture the actual behavior of the functionality. Write a test case such that it fails the expected behaviour confirming that the test is testing the functionality.
+* Tests should be independent: Focus on one functionality at a time and progress in an incremental manner. Every test should be self-sufficient and capable of working in isolation. It should not be dependent on any other test case to avoid complexity.
+* Execute tests regularly: A test should be conducted before and after coding. It should also be performed after code refactoring. In simple words, run the test for any code change or code update to ensure that any regressions if found should be fixed on time and the development pace should be on track.
 * Tests for positive and negative scenarios: Tests for positive scenarios are fine however, tests for negative scenarios are also important. This surfaces any potential issues with the code and makes the system robust.
-* Give significance to testing: Testing is an indispensable part of Software Development Life Cycle (SDLC), and TDD ensures that tests are obligatory at any stage of development. Adequate time and resources should be employed in TDD to make it more robust. Arrange proper training to the development team and encourage them to embrace the TDD and follow its best practices. Prioritising testing, will ensure the Software’s quality is not neglected and is aligned with the need of the end user.
+* Give significance to testing: Testing is an indispensable part of the Software Development Life Cycle (SDLC), and TDD ensures that tests are obligatory at any stage of development. Adequate time and resources should be employed in TDD to make it more robust. Arrange proper training for the development team and encourage them to embrace the TDD and follow its best practices. Prioritizing testing will ensure the Software’s quality is not neglected and is aligned with the needs of the end user.
+
+# Sreenshot of TDD Proess
+![Screenshot 2024-02-25 131001](https://github.com/Sakil-JU-CSE-28/Dhaka-Metro-Rail/assets/50700465/3bece8fc-5280-4e1a-9169-84959d01fda0)
+![Screenshot 2024-02-25 131245](https://github.com/Sakil-JU-CSE-28/Dhaka-Metro-Rail/assets/50700465/c1725d28-0d25-4e98-9400-3443b8ff4a24)
+
+
+
